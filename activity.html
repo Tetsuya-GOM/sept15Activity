@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+
+
+     //part 1 --- Declaring Functions
+    // Task 1
+    function startWorkout() {
+      console.log("Workout Started!");
+    }
+
+    // Task 2
+    function calculateSteps() {
+      let morning = 2500;
+      let evening = 3000;
+      let totalSteps = morning + evening;
+      console.log("Total Steps:", totalSteps);
+    }
+
+    // Task 3
+    startWorkout();
+    calculateSteps();
+
+    //part 2 --- function parameters and arguments
+
+    //Task 1 
+    function logWorkout(activity = "Unknown Activity", duration) {
+      console.log(`I did ${activity} for ${duration} minutes.`);
+    } 
+
+    //Task 2
+    logWorkout("Running", 30);
+    logWorkout("Swimming", 45);
+    logWorkout("Basketbsll", 60);
+
+    //Task 3
+    logWorkout(undefined, 20);
+
+
+    // Part 3 --- Returning Values
+
+    // Task 1
+    function caloriesBurned(minutes) {
+      return minutes * 5;
+    }
+
+    // Task 2
+    let calories = caloriesBurned(30);
+    console.log("Calories burned:", calories);
+
+    // Task 3
+    function isGoalMet(steps) {
+      return steps >= 10000;
+    }
+
+    // Task 4
+    console.log(isGoalMet(12000)); 
+    console.log(isGoalMet(8000));  
+
+    // Part 4 --- Function Invocation
+
+    // Task 1
+    function multiplyCalories(rate, minutes) {
+      return rate * minutes;
+    }
+
+    // Task 2
+    function dailyCalories(rate, minutes) {
+      let totalCalories = multiplyCalories(rate, minutes) + 50; 
+      return totalCalories;
+    }
+
+    // Task 3
+    console.log(dailyCalories(8, 30)); 
+
+
+    // Part 5 --- Scope Practice
+
+    // Task 1
+    let program = "Fitness Tracker";
+
+    // Task 2: 
+    function printProgram() {
+      console.log(program); 
+      let workoutType = "Cardio"; 
+      console.log(workoutType);   
+    }
+
+    // Task 3
+    printProgram();
+
+    // Task 4--  I created a gloobal variable 'program' and a local variable 'workoutType' inside the function.
+
+
+    
+    // Part 6 ---  Variable Hoisting
+
+    console.log(fitnessGoal); 
+
+    var fitnessGoal = "Run 5 kilometers";
+    console.log(fitnessGoal); 
+    
+  </script>
+</body>
+</html>
